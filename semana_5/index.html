@@ -8,16 +8,31 @@
 </head>
 <body>
     <header>
-        <h1>Galería de Imágenes</h1>
-        <div class="controls">
-            <input type="url" id="imageUrl" placeholder="Ingresa URL de imagen (ej. https://example.com/img.jpg)" required>
-            <button id="addBtn">Agregar Imagen</button>
-            <button id="deleteBtn" disabled>Eliminar Imagen Seleccionada</button>
-        </div>
+        <h1> Mi Galería de Imágenes Montañismo </h1>
     </header>
+
     <main>
-        <div id="gallery" class="gallery"></div>
+        <!-- Sección para agregar imágenes -->
+        <section class="add-image-section">
+            <h2>Agregar Nueva Imagen</h2>
+            <div class="input-group">
+                <input type="url" id="imageUrl" placeholder="Ingresa la URL de la imagen (ej: https://ejemplo.com/imagen.jpg)" required>
+                <button id="addImageBtn">➕ Agregar Imagen</button>
+            </div>
+        </section>
+
+        <!-- Controles de la galería -->
+        <section class="controls">
+            <button id="deleteSelectedBtn" disabled>🗑️ Eliminar Imagen Seleccionada</button>
+            <span id="status">Selecciona una imagen para eliminarla</span>
+        </section>
+
+        <!-- Galería de imágenes -->
+        <section class="gallery" id="gallery">
+            <!-- Las imágenes se agregarán aquí dinámicamente -->
+        </section>
     </main>
+
     <script src="script.js"></script>
 </body>
 </html>
